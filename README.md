@@ -1,4 +1,4 @@
-# Topic Classification Project
+# Topic CLassification
 Built from scratch without using any pretrained models, as per the given constraints.
 
 ## Overview
